@@ -1,0 +1,3 @@
+# Minha opnião sobre o módulo
+
+Concluir este projeto foi uma experiência reveladora. O que mais me impressionou foi a facilidade com que pude testar e implementar funcionalidades de IA complexas, como a análise de sentimento e a conversão de texto em fala, sem a necessidade de escrever uma única linha de código. O Azure AI Language Studio e o Speech Studio funcionam como verdadeiros playgrounds, democratizando o acesso a essa tecnologia. Minha principal reflexão é sobre como esses serviços de NLP em nuvem estão pavimentando o caminho para uma nova geração de aplicativos que não apenas processam dados, mas também compreendem e interagem com a linguagem humana de forma mais natural e inteligente.
